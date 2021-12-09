@@ -1,7 +1,7 @@
 # Narrative Content
-Loubna
-Karnan
+* Loubna
+* Karnan
 
 # Developers
-John
-Krzysztof
+* John
+* Krzysztof
