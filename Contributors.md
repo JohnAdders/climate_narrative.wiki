@@ -8,7 +8,7 @@
 | Mortgages | Lending exposure types | Robert Stevens | Nationwide |
 | Manufacturing | Sector | Paul Barrett | AIG |
 | Transport | Sector | Murray Birt | DWS |
-| Property | Underwriting class | Matthew Foote | Willis Towers Watson |
+| Property | Underwriting class | Matt Foote | Willis Towers Watson |
 | Metals/Mining	| Sector | Louis de Fauconval | BNP Paribas |
 | Financial Services | Sector | Jo Paisley | GARP |
 | Utilities | Sector | Jeremy Lawson | Aberdeen Standard Investments |
