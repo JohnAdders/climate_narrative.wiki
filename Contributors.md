@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | Consumer products | Sector | William Powell | Santander|
 | Commercial Real Estate Services | Sector | Tony Rooke | Willis Towers Watson |
-| Sovereign (UK, US) | Asset classes | Samuel Mary | Pimco|
+| Sovereign (UK, US & Europe) | Asset classes | Samuel Mary | Pimco|
 | Mortgages | Lending exposure types | Robert Stevens | Nationwide |
 | Manufacturing | Sector | Paul Barrett | AIG |
 | Property | Underwriting class | Matthew Foote | Willis Towers Watson |
