@@ -12,7 +12,7 @@
 | Financial Services | Sector | Jo Paisley | Garp |
 | Financial Services | Sector | Maxine Nelson | Garp |
 | Financial Services/Utilities | Sector | Jeremy Lawson | Aberdeen Asset Management |
-| Health | Underwriting class |	Jason domoney | Bupa |
+| Health | Underwriting class |	Jason Domoney | Bupa |
 | Agriculture |	Sector | Gaurav Kwatra | HSBC |
 | Protection | Underwriting class | Nicola Shaw | Aviva |
 | Protection | Underwriting class | Robert Mellows | Aviva |
@@ -22,7 +22,7 @@
 | Telecoms | Sector | Loubna Benkirane | Aviva |
 | Savings & Retirement | Underwriting class | Kaisie Rayner | Royal London |
 | Savings & Retirement | Underwriting class | Jinwee Tan | Prudential |
-| Motor and Casualty	| Underwriting class | Francis Reardon | Zurich |
+| Motor and Casualty | Underwriting class | Francis Reardon | Zurich |
 | Aviation and Marine |	Underwriting class | Edward Shone | Lloyds |
 
 # Developers
