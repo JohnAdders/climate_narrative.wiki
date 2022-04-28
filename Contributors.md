@@ -29,3 +29,5 @@
 | John Adcock | Aviva |
 | Krzysztof Opalski | Aviva |
 | Karnan Narendrakumar | Aviva |
+| Loubna Benkirane  | Aviva |
+| Harry Landles | Aviva |
