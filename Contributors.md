@@ -9,13 +9,13 @@
 | Manufacturing | Sector | Paul Barrett | AIG |
 | Transport | Sector | Murray Birt | DWS |
 | Property | Underwriting class | Matt Foote | Willis Towers Watson |
-| Metals/Mining	| Sector | Louis de Fauconval | BNP Paribas |
+| Mining	| Sector | Louis de Fauconval | BNP Paribas |
 | Financial Services | Sector | Jo Paisley | GARP |
 | Utilities | Sector | Jeremy Lawson | Abrdn |
 | Health | Underwriting class |	Jason Domoney | BUPA |
 | Agriculture |	Sector | Gaurav Kwatra | HSBC |
 | Protection | Underwriting class | Ben Carr | Aviva |
-| Oil/Gas | Sector | Lauren McNicoll | JP Morgan |
+| Oil and Gas | Sector | Lauren McNicoll | JP Morgan |
 | Construction | Sector | Vinod Kumar | Standard Chartered |
 | Telecoms | Sector | Loubna Benkirane | Aviva |
 | Savings & Retirement | Underwriting class | Kaisie Rayner, Jin Wee Tan | Royal London, Prudential |
