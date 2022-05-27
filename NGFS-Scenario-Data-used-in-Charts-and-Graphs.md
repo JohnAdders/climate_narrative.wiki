@@ -1,4 +1,4 @@
-This page provides further details of the data used to produce the graphs in the scenario analysis.
+This page provide further details on the NGFS databases used to support the CFRF on-line climate scenario analysis narrative tool and generate associated graphs.
 
 ## Transition Risk
 
