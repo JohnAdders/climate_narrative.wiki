@@ -23,7 +23,7 @@
 | Motor | Underwriting class | Kate Newton | Direct Line |
 | Aviation | Underwriting class | Edward Shone | Lloyds |
 | Marine | Underwriting class | Edward Shone | Lloyds |
-| Energy | Underwriting class | Edward Shone | Lloyds |
+| Energy | Underwriting class | Harry Landles | Aviva |
 | Unsecured Retail Lending | Lending exposure types | Adityadeb Mukherjee | Lloyds |
 
 # Developers
