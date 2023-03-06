@@ -1,3 +1,5 @@
+The following list of contributors relates to the Beta version of the CFRF Scenario Analysis Online Narrative Tool. Subsequent updates to the Tool (since the Beta version) have been reviewed by the CFRF Scenario Analysis Working Group.
+
 # Narrative Content
 
 | Area | Type | Name | Company |
